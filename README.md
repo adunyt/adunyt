@@ -9,6 +9,7 @@ gitHub = GetComponent<GitHub>();
 gitHub.print("Hello world!👋");
 ```
 
+![](https://komarev.com/ghpvc/?username=adunyt&style=for-the-badge)
 
 ###
 
@@ -55,11 +56,5 @@ gitHub.print("Hello world!👋");
 ###
 
 <h4 align="center">Thank you for visit! See you soon</h4>
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/adunyt/count.svg?"  />
-</div>
 
 ###
